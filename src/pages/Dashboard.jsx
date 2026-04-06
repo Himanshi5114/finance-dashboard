@@ -8,7 +8,11 @@ function Dashboard() {
   const [role, setRole] = useState("viewer");
 
   const [data, setData] = useState(() => {
-    return JSON.parse(localStorage.getItem("transactions")) || [];
+    try {
+      return JSON.parse(localStorage.getItem("transactions")) || [];
+    } catch (e) {
+      return [];
+    }
   });
 
   useEffect(() => {
