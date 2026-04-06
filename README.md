@@ -1,18 +1,108 @@
-# React + Vite
+#  Finance Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and interactive Finance Dashboard built using React. This project helps users track income, expenses, and savings with a clean UI, charts, and transaction management.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+##  Features
 
-## React Compiler
+- 📊 Track Income, Expenses, and Total Balance  
+- 🧾 Add and Delete Transactions  
+- 🔍 Search, Filter, and Sort functionality  
+- 📈 Charts for financial insights  
+- 🌙 Dark and Light Mode  
+- 📤 Export transactions as CSV  
+- 🧠 Smart insights (highest spending category, savings)  
+- 📱 Fully responsive design  
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
 
-Note: This will impact Vite dev & build performances.
+##  Tech Stack
 
-## Expanding the ESLint configuration
+- React (Vite)  
+- Tailwind CSS  
+- Framer Motion  
+- JavaScript (ES6+)  
+- JSON Server (for API)  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+##  Project Structure
+
+src/
+ ├── components/
+ │    ├── SummaryCard.jsx
+ │    ├── Charts.jsx
+ │    ├── TransactionTable.jsx
+ │
+ ├── pages/
+ │    ├── Dashboard.jsx
+ │
+ ├── data/
+ │    ├── transactions.js
+ │
+ ├── App.jsx
+ └── main.jsx
+
+##  Installation & Setup
+
+1. Clone the repository  
+git clone https://github.com/Himanshi5114/finance-dashboard.git  
+
+2. Go to project folder  
+cd finance-dashboard  
+
+3. Install dependencies  
+npm install  
+
+4. Run the project  
+npm run dev  
+
+##  API Setup (JSON Server)
+
+Install JSON server  
+npm install -g json-server  
+
+Run API  
+json-server --watch db.json --port 5000  
+
+API URL  
+http://localhost:5000/transactions  
+
+
+##  Dark Mode
+
+- Toggle available in dashboard  
+- Theme stored in localStorage  
+- Works on page reload  
+
+
+##  Dashboard Includes
+
+- Total Balance  
+- Income  
+- Expenses  
+- Balance Trend Chart  
+- Spending Breakdown  
+- Transaction Table  
+
+
+##  Insights
+
+- Highest spending category  
+- Income vs Expense comparison  
+- Estimated savings  
+
+
+##  Export Feature
+
+- Export all transactions as CSV  
+
+##  Notes
+
+- Ensure API is running before loading dashboard  
+- If data shows ₹0, check API or JSON structure  
+- Dark mode inputs may need styling fix  
+
+
+##  Author
+
+Himanshi  
+GitHub: https://github.com/Himanshi5114  
