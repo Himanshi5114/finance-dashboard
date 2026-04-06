@@ -1,0 +1,26 @@
+{
+  "transactions": [
+    {
+      "date": "06/04/2026",
+      "amount": 500,
+      "category": "shoes",
+      "type": "expense",
+      "id": "ma-nXawGdhw"
+    },
+    {
+      "date": "06/04/2026",
+      "amount": 2000,
+      "category": "salary",
+      "type": "income",
+      "id": "Z1QYI9PsL34"
+    },
+    {
+      "date": "06/04/2026",
+      "amount": 400,
+      "category": "food",
+      "type": "expense",
+      "id": "OIaombT8YbA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
